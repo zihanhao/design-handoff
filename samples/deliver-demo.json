@@ -1,0 +1,1085 @@
+{
+  "name": "Deliver Demo",
+  "document": {
+    "id": "0:0",
+    "name": "Document",
+    "type": "DOCUMENT",
+    "children": [
+      {
+        "id": "0:1",
+        "name": "Page 1",
+        "type": "CANVAS",
+        "children": [
+          {
+            "id": "demo-31",
+            "name": "Sign in / 登录",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 0,
+              "y": 0,
+              "width": 375,
+              "height": 720
+            },
+            "visible": true,
+            "clipsContent": true,
+            "fills": [
+              {
+                "type": "GRADIENT_LINEAR",
+                "visible": true,
+                "gradientStops": [
+                  {
+                    "position": 0,
+                    "color": {
+                      "r": 0.043137254901960784,
+                      "g": 0.07058823529411765,
+                      "b": 0.12549019607843137,
+                      "a": 1
+                    }
+                  },
+                  {
+                    "position": 1,
+                    "color": {
+                      "r": 0.07450980392156863,
+                      "g": 0.15294117647058825,
+                      "b": 0.24705882352941178,
+                      "a": 1
+                    }
+                  }
+                ],
+                "gradientHandlePositions": [
+                  {
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "x": 0.35,
+                    "y": 1
+                  },
+                  {
+                    "x": 0.295,
+                    "y": 0.62
+                  }
+                ]
+              }
+            ],
+            "children": [
+              {
+                "id": "demo-17",
+                "name": "Glow",
+                "type": "ELLIPSE",
+                "absoluteBoundingBox": {
+                  "x": -80,
+                  "y": -90,
+                  "width": 290,
+                  "height": 290
+                },
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "GRADIENT_RADIAL",
+                    "visible": true,
+                    "gradientStops": [
+                      {
+                        "position": 0,
+                        "color": {
+                          "r": 0.13333333333333333,
+                          "g": 0.8274509803921568,
+                          "b": 0.9333333333333333,
+                          "a": 0.3
+                        }
+                      },
+                      {
+                        "position": 1,
+                        "color": {
+                          "r": 0.13333333333333333,
+                          "g": 0.8274509803921568,
+                          "b": 0.9333333333333333,
+                          "a": 0
+                        }
+                      }
+                    ],
+                    "gradientHandlePositions": [
+                      {
+                        "x": 0.5,
+                        "y": 0.5
+                      },
+                      {
+                        "x": 1,
+                        "y": 0.5
+                      },
+                      {
+                        "x": 0.87,
+                        "y": 0.62
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "demo-18",
+                "name": "Logo Mark",
+                "type": "RECTANGLE",
+                "absoluteBoundingBox": {
+                  "x": 32,
+                  "y": 88,
+                  "width": 52,
+                  "height": 52
+                },
+                "visible": true,
+                "cornerRadius": 16,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.13333333333333333,
+                      "g": 0.8274509803921568,
+                      "b": 0.9333333333333333,
+                      "a": 1
+                    },
+                    "opacity": 1,
+                    "visible": true
+                  }
+                ]
+              },
+              {
+                "id": "demo-19",
+                "name": "Logo Dot",
+                "type": "ELLIPSE",
+                "absoluteBoundingBox": {
+                  "x": 50,
+                  "y": 106,
+                  "width": 16,
+                  "height": 16
+                },
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.023529411764705882,
+                      "g": 0.07058823529411765,
+                      "b": 0.11764705882352941,
+                      "a": 1
+                    },
+                    "opacity": 1,
+                    "visible": true
+                  }
+                ]
+              },
+              {
+                "id": "demo-20",
+                "name": "Title",
+                "type": "TEXT",
+                "absoluteBoundingBox": {
+                  "x": 32,
+                  "y": 164,
+                  "width": 311,
+                  "height": 40
+                },
+                "visible": true,
+                "characters": "欢迎回来",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.9725490196078431,
+                      "g": 0.9803921568627451,
+                      "b": 0.9882352941176471,
+                      "a": 1
+                    },
+                    "opacity": 1,
+                    "visible": true
+                  }
+                ],
+                "style": {
+                  "fontFamily": "PingFang SC",
+                  "fontSize": 28,
+                  "fontWeight": 600,
+                  "lineHeightPx": 40,
+                  "letterSpacing": 0,
+                  "textAlignHorizontal": "LEFT"
+                }
+              },
+              {
+                "id": "demo-21",
+                "name": "Subtitle",
+                "type": "TEXT",
+                "absoluteBoundingBox": {
+                  "x": 32,
+                  "y": 210,
+                  "width": 311,
+                  "height": 22
+                },
+                "visible": true,
+                "characters": "登录以继续使用 Deliver 设计交付台",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.5607843137254902,
+                      "g": 0.6392156862745098,
+                      "b": 0.7411764705882353,
+                      "a": 1
+                    },
+                    "opacity": 1,
+                    "visible": true
+                  }
+                ],
+                "style": {
+                  "fontFamily": "PingFang SC",
+                  "fontSize": 14,
+                  "fontWeight": 400,
+                  "lineHeightPx": 22,
+                  "letterSpacing": 0,
+                  "textAlignHorizontal": "LEFT"
+                }
+              },
+              {
+                "id": "demo-29",
+                "name": "Form",
+                "type": "FRAME",
+                "absoluteBoundingBox": {
+                  "x": 32,
+                  "y": 260,
+                  "width": 311,
+                  "height": 236
+                },
+                "visible": true,
+                "children": [
+                  {
+                    "id": "demo-22",
+                    "name": "Input / Email",
+                    "type": "RECTANGLE",
+                    "absoluteBoundingBox": {
+                      "x": 32,
+                      "y": 260,
+                      "width": 311,
+                      "height": 48
+                    },
+                    "visible": true,
+                    "cornerRadius": 12,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "color": {
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 0.05
+                        },
+                        "visible": true
+                      }
+                    ],
+                    "strokes": [
+                      {
+                        "type": "SOLID",
+                        "color": {
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 0.14
+                        },
+                        "visible": true
+                      }
+                    ],
+                    "strokeWeight": 1,
+                    "strokeAlign": "INSIDE"
+                  },
+                  {
+                    "id": "demo-23",
+                    "name": "Placeholder / Email",
+                    "type": "TEXT",
+                    "absoluteBoundingBox": {
+                      "x": 48,
+                      "y": 273,
+                      "width": 240,
+                      "height": 22
+                    },
+                    "visible": true,
+                    "characters": "name@company.com",
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "color": {
+                          "r": 0.39215686274509803,
+                          "g": 0.4549019607843137,
+                          "b": 0.5450980392156862,
+                          "a": 1
+                        },
+                        "opacity": 1,
+                        "visible": true
+                      }
+                    ],
+                    "style": {
+                      "fontFamily": "PingFang SC",
+                      "fontSize": 14,
+                      "fontWeight": 400,
+                      "lineHeightPx": 22,
+                      "letterSpacing": 0,
+                      "textAlignHorizontal": "LEFT"
+                    }
+                  },
+                  {
+                    "id": "demo-24",
+                    "name": "Input / Password",
+                    "type": "RECTANGLE",
+                    "absoluteBoundingBox": {
+                      "x": 32,
+                      "y": 324,
+                      "width": 311,
+                      "height": 48
+                    },
+                    "visible": true,
+                    "cornerRadius": 12,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "color": {
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 0.05
+                        },
+                        "visible": true
+                      }
+                    ],
+                    "strokes": [
+                      {
+                        "type": "SOLID",
+                        "color": {
+                          "r": 1,
+                          "g": 1,
+                          "b": 1,
+                          "a": 0.14
+                        },
+                        "visible": true
+                      }
+                    ],
+                    "strokeWeight": 1,
+                    "strokeAlign": "INSIDE"
+                  },
+                  {
+                    "id": "demo-25",
+                    "name": "Placeholder / Password",
+                    "type": "TEXT",
+                    "absoluteBoundingBox": {
+                      "x": 48,
+                      "y": 337,
+                      "width": 200,
+                      "height": 22
+                    },
+                    "visible": true,
+                    "characters": "••••••••••",
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "color": {
+                          "r": 0.39215686274509803,
+                          "g": 0.4549019607843137,
+                          "b": 0.5450980392156862,
+                          "a": 1
+                        },
+                        "opacity": 1,
+                        "visible": true
+                      }
+                    ],
+                    "style": {
+                      "fontFamily": "PingFang SC",
+                      "fontSize": 14,
+                      "fontWeight": 400,
+                      "lineHeightPx": 22,
+                      "letterSpacing": 0,
+                      "textAlignHorizontal": "LEFT"
+                    }
+                  },
+                  {
+                    "id": "demo-26",
+                    "name": "Button / Primary",
+                    "type": "RECTANGLE",
+                    "absoluteBoundingBox": {
+                      "x": 32,
+                      "y": 396,
+                      "width": 311,
+                      "height": 48
+                    },
+                    "visible": true,
+                    "cornerRadius": 12,
+                    "fills": [
+                      {
+                        "type": "GRADIENT_LINEAR",
+                        "visible": true,
+                        "gradientStops": [
+                          {
+                            "position": 0,
+                            "color": {
+                              "r": 0.403921568627451,
+                              "g": 0.9098039215686274,
+                              "b": 0.9764705882352941,
+                              "a": 1
+                            }
+                          },
+                          {
+                            "position": 1,
+                            "color": {
+                              "r": 0.13333333333333333,
+                              "g": 0.8274509803921568,
+                              "b": 0.9333333333333333,
+                              "a": 1
+                            }
+                          }
+                        ],
+                        "gradientHandlePositions": [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 1,
+                            "y": 1
+                          },
+                          {
+                            "x": 0.62,
+                            "y": 0.62
+                          }
+                        ]
+                      }
+                    ],
+                    "effects": [
+                      {
+                        "type": "DROP_SHADOW",
+                        "color": {
+                          "r": 0.13333333333333333,
+                          "g": 0.8274509803921568,
+                          "b": 0.9333333333333333,
+                          "a": 0.35
+                        },
+                        "offset": {
+                          "x": 0,
+                          "y": 8
+                        },
+                        "radius": 20,
+                        "spread": 0,
+                        "visible": true
+                      }
+                    ]
+                  },
+                  {
+                    "id": "demo-27",
+                    "name": "Button Label",
+                    "type": "TEXT",
+                    "absoluteBoundingBox": {
+                      "x": 32,
+                      "y": 408,
+                      "width": 311,
+                      "height": 24
+                    },
+                    "visible": true,
+                    "characters": "登 录",
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "color": {
+                          "r": 0.023529411764705882,
+                          "g": 0.07058823529411765,
+                          "b": 0.11764705882352941,
+                          "a": 1
+                        },
+                        "opacity": 1,
+                        "visible": true
+                      }
+                    ],
+                    "style": {
+                      "fontFamily": "PingFang SC",
+                      "fontSize": 15,
+                      "fontWeight": 600,
+                      "lineHeightPx": 24,
+                      "letterSpacing": 0,
+                      "textAlignHorizontal": "CENTER"
+                    }
+                  },
+                  {
+                    "id": "demo-28",
+                    "name": "Link / Forgot",
+                    "type": "TEXT",
+                    "absoluteBoundingBox": {
+                      "x": 32,
+                      "y": 468,
+                      "width": 311,
+                      "height": 20
+                    },
+                    "visible": true,
+                    "characters": "忘记密码？",
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "color": {
+                          "r": 0.13333333333333333,
+                          "g": 0.8274509803921568,
+                          "b": 0.9333333333333333,
+                          "a": 1
+                        },
+                        "opacity": 1,
+                        "visible": true
+                      }
+                    ],
+                    "style": {
+                      "fontFamily": "PingFang SC",
+                      "fontSize": 13,
+                      "fontWeight": 400,
+                      "lineHeightPx": 20,
+                      "letterSpacing": 0,
+                      "textAlignHorizontal": "RIGHT"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "demo-30",
+                "name": "Footer",
+                "type": "TEXT",
+                "absoluteBoundingBox": {
+                  "x": 32,
+                  "y": 672,
+                  "width": 311,
+                  "height": 18
+                },
+                "visible": true,
+                "characters": "v3.2 · Design Handoff · 纯前端交付",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.29411764705882354,
+                      "g": 0.37254901960784315,
+                      "b": 0.4627450980392157,
+                      "a": 1
+                    },
+                    "opacity": 1,
+                    "visible": true
+                  }
+                ],
+                "style": {
+                  "fontFamily": "PingFang SC",
+                  "fontSize": 12,
+                  "fontWeight": 400,
+                  "lineHeightPx": 18,
+                  "letterSpacing": 0,
+                  "textAlignHorizontal": "CENTER"
+                }
+              }
+            ]
+          },
+          {
+            "id": "demo-32",
+            "name": "Card / 数据概览",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 455,
+              "y": 0,
+              "width": 340,
+              "height": 168
+            },
+            "visible": true,
+            "cornerRadius": 20,
+            "fills": [
+              {
+                "type": "SOLID",
+                "color": {
+                  "r": 0.06274509803921569,
+                  "g": 0.10196078431372549,
+                  "b": 0.16470588235294117,
+                  "a": 1
+                },
+                "opacity": 1,
+                "visible": true
+              }
+            ],
+            "strokes": [
+              {
+                "type": "SOLID",
+                "color": {
+                  "r": 1,
+                  "g": 1,
+                  "b": 1,
+                  "a": 0.08
+                },
+                "visible": true
+              }
+            ],
+            "strokeWeight": 1,
+            "strokeAlign": "INSIDE",
+            "effects": [
+              {
+                "type": "DROP_SHADOW",
+                "color": {
+                  "r": 0,
+                  "g": 0,
+                  "b": 0,
+                  "a": 0.45
+                },
+                "offset": {
+                  "x": 0,
+                  "y": 16
+                },
+                "radius": 32,
+                "spread": 0,
+                "visible": true
+              }
+            ],
+            "exportSettings": [
+              {
+                "format": "PNG",
+                "constraint": {
+                  "type": "SCALE",
+                  "value": 2
+                }
+              }
+            ],
+            "clipsContent": true,
+            "children": [
+              {
+                "id": "demo-1",
+                "name": "Label",
+                "type": "TEXT",
+                "absoluteBoundingBox": {
+                  "x": 479,
+                  "y": 22,
+                  "width": 160,
+                  "height": 18
+                },
+                "visible": true,
+                "characters": "今日处理订单",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.5607843137254902,
+                      "g": 0.6392156862745098,
+                      "b": 0.7411764705882353,
+                      "a": 1
+                    },
+                    "opacity": 1,
+                    "visible": true
+                  }
+                ],
+                "style": {
+                  "fontFamily": "PingFang SC",
+                  "fontSize": 13,
+                  "fontWeight": 400,
+                  "lineHeightPx": 18,
+                  "letterSpacing": 0,
+                  "textAlignHorizontal": "LEFT"
+                }
+              },
+              {
+                "id": "demo-2",
+                "name": "Value",
+                "type": "TEXT",
+                "absoluteBoundingBox": {
+                  "x": 479,
+                  "y": 44,
+                  "width": 170,
+                  "height": 42
+                },
+                "visible": true,
+                "characters": "12,480",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.9725490196078431,
+                      "g": 0.9803921568627451,
+                      "b": 0.9882352941176471,
+                      "a": 1
+                    },
+                    "opacity": 1,
+                    "visible": true
+                  }
+                ],
+                "style": {
+                  "fontFamily": "PingFang SC",
+                  "fontSize": 34,
+                  "fontWeight": 700,
+                  "lineHeightPx": 42,
+                  "letterSpacing": 0,
+                  "textAlignHorizontal": "LEFT"
+                }
+              },
+              {
+                "id": "demo-3",
+                "name": "Trend Badge",
+                "type": "RECTANGLE",
+                "absoluteBoundingBox": {
+                  "x": 711,
+                  "y": 24,
+                  "width": 60,
+                  "height": 26
+                },
+                "visible": true,
+                "cornerRadius": 13,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.20392156862745098,
+                      "g": 0.8274509803921568,
+                      "b": 0.6,
+                      "a": 0.16
+                    },
+                    "visible": true
+                  }
+                ]
+              },
+              {
+                "id": "demo-4",
+                "name": "Trend Text",
+                "type": "TEXT",
+                "absoluteBoundingBox": {
+                  "x": 711,
+                  "y": 29,
+                  "width": 60,
+                  "height": 16
+                },
+                "visible": true,
+                "characters": "+12.4%",
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.20392156862745098,
+                      "g": 0.8274509803921568,
+                      "b": 0.6,
+                      "a": 1
+                    },
+                    "opacity": 1,
+                    "visible": true
+                  }
+                ],
+                "style": {
+                  "fontFamily": "PingFang SC",
+                  "fontSize": 12,
+                  "fontWeight": 600,
+                  "lineHeightPx": 16,
+                  "letterSpacing": 0,
+                  "textAlignHorizontal": "CENTER"
+                }
+              },
+              {
+                "id": "demo-5",
+                "name": "Bar 01",
+                "type": "RECTANGLE",
+                "absoluteBoundingBox": {
+                  "x": 479,
+                  "y": 118,
+                  "width": 14,
+                  "height": 30
+                },
+                "visible": true,
+                "cornerRadius": 4,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.13333333333333333,
+                      "g": 0.8274509803921568,
+                      "b": 0.9333333333333333,
+                      "a": 1
+                    },
+                    "opacity": 0.22,
+                    "visible": true
+                  }
+                ]
+              },
+              {
+                "id": "demo-6",
+                "name": "Bar 02",
+                "type": "RECTANGLE",
+                "absoluteBoundingBox": {
+                  "x": 503.34000000000003,
+                  "y": 104,
+                  "width": 14,
+                  "height": 44
+                },
+                "visible": true,
+                "cornerRadius": 4,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.13333333333333333,
+                      "g": 0.8274509803921568,
+                      "b": 0.9333333333333333,
+                      "a": 1
+                    },
+                    "opacity": 0.3,
+                    "visible": true
+                  }
+                ]
+              },
+              {
+                "id": "demo-7",
+                "name": "Bar 03",
+                "type": "RECTANGLE",
+                "absoluteBoundingBox": {
+                  "x": 527.6800000000001,
+                  "y": 110,
+                  "width": 14,
+                  "height": 38
+                },
+                "visible": true,
+                "cornerRadius": 4,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.13333333333333333,
+                      "g": 0.8274509803921568,
+                      "b": 0.9333333333333333,
+                      "a": 1
+                    },
+                    "opacity": 0.26,
+                    "visible": true
+                  }
+                ]
+              },
+              {
+                "id": "demo-8",
+                "name": "Bar 04",
+                "type": "RECTANGLE",
+                "absoluteBoundingBox": {
+                  "x": 552.02,
+                  "y": 92,
+                  "width": 14,
+                  "height": 56
+                },
+                "visible": true,
+                "cornerRadius": 4,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.13333333333333333,
+                      "g": 0.8274509803921568,
+                      "b": 0.9333333333333333,
+                      "a": 1
+                    },
+                    "opacity": 0.38,
+                    "visible": true
+                  }
+                ]
+              },
+              {
+                "id": "demo-9",
+                "name": "Bar 05",
+                "type": "RECTANGLE",
+                "absoluteBoundingBox": {
+                  "x": 576.36,
+                  "y": 100,
+                  "width": 14,
+                  "height": 48
+                },
+                "visible": true,
+                "cornerRadius": 4,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.13333333333333333,
+                      "g": 0.8274509803921568,
+                      "b": 0.9333333333333333,
+                      "a": 1
+                    },
+                    "opacity": 0.32,
+                    "visible": true
+                  }
+                ]
+              },
+              {
+                "id": "demo-10",
+                "name": "Bar 06",
+                "type": "RECTANGLE",
+                "absoluteBoundingBox": {
+                  "x": 600.7,
+                  "y": 82,
+                  "width": 14,
+                  "height": 66
+                },
+                "visible": true,
+                "cornerRadius": 4,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.13333333333333333,
+                      "g": 0.8274509803921568,
+                      "b": 0.9333333333333333,
+                      "a": 1
+                    },
+                    "opacity": 0.46,
+                    "visible": true
+                  }
+                ]
+              },
+              {
+                "id": "demo-11",
+                "name": "Bar 07",
+                "type": "RECTANGLE",
+                "absoluteBoundingBox": {
+                  "x": 625.04,
+                  "y": 90,
+                  "width": 14,
+                  "height": 58
+                },
+                "visible": true,
+                "cornerRadius": 4,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.13333333333333333,
+                      "g": 0.8274509803921568,
+                      "b": 0.9333333333333333,
+                      "a": 1
+                    },
+                    "opacity": 0.4,
+                    "visible": true
+                  }
+                ]
+              },
+              {
+                "id": "demo-12",
+                "name": "Bar 08",
+                "type": "RECTANGLE",
+                "absoluteBoundingBox": {
+                  "x": 649.38,
+                  "y": 70,
+                  "width": 14,
+                  "height": 78
+                },
+                "visible": true,
+                "cornerRadius": 4,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.13333333333333333,
+                      "g": 0.8274509803921568,
+                      "b": 0.9333333333333333,
+                      "a": 1
+                    },
+                    "opacity": 0.56,
+                    "visible": true
+                  }
+                ]
+              },
+              {
+                "id": "demo-13",
+                "name": "Bar 09",
+                "type": "RECTANGLE",
+                "absoluteBoundingBox": {
+                  "x": 673.72,
+                  "y": 84,
+                  "width": 14,
+                  "height": 64
+                },
+                "visible": true,
+                "cornerRadius": 4,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.13333333333333333,
+                      "g": 0.8274509803921568,
+                      "b": 0.9333333333333333,
+                      "a": 1
+                    },
+                    "opacity": 0.48,
+                    "visible": true
+                  }
+                ]
+              },
+              {
+                "id": "demo-14",
+                "name": "Bar 10",
+                "type": "RECTANGLE",
+                "absoluteBoundingBox": {
+                  "x": 698.06,
+                  "y": 60,
+                  "width": 14,
+                  "height": 88
+                },
+                "visible": true,
+                "cornerRadius": 4,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.13333333333333333,
+                      "g": 0.8274509803921568,
+                      "b": 0.9333333333333333,
+                      "a": 1
+                    },
+                    "opacity": 0.68,
+                    "visible": true
+                  }
+                ]
+              },
+              {
+                "id": "demo-15",
+                "name": "Bar 11",
+                "type": "RECTANGLE",
+                "absoluteBoundingBox": {
+                  "x": 722.4,
+                  "y": 72,
+                  "width": 14,
+                  "height": 76
+                },
+                "visible": true,
+                "cornerRadius": 4,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.13333333333333333,
+                      "g": 0.8274509803921568,
+                      "b": 0.9333333333333333,
+                      "a": 1
+                    },
+                    "opacity": 0.6,
+                    "visible": true
+                  }
+                ]
+              },
+              {
+                "id": "demo-16",
+                "name": "Bar 12",
+                "type": "RECTANGLE",
+                "absoluteBoundingBox": {
+                  "x": 746.74,
+                  "y": 50,
+                  "width": 14,
+                  "height": 98
+                },
+                "visible": true,
+                "cornerRadius": 4,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "color": {
+                      "r": 0.13333333333333333,
+                      "g": 0.8274509803921568,
+                      "b": 0.9333333333333333,
+                      "a": 1
+                    },
+                    "opacity": 1,
+                    "visible": true
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
